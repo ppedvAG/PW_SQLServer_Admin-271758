@@ -1,0 +1,72 @@
+/*
+
+Virtualsierung:
+	Tipp: Jede Änderung an der VM Hardware muss im SQL Server nachvollzogen werden
+	 ---> Max Memory immer vergebene (OS!)
+	 ---> Min Memory hat keine Auswirkung wird nix reserviert
+	   (Idee Max Arebtissatz im Taskmanager für sqlservr.exe
+	   --> könntr der Min Wert sein)
+     
+	 ---> MAXDOP: wieviel Kerne darf eine Abfrage verwenden
+				  (Limit = 8)
+	 ---> DatenDateien der Tempdb = Anzahl der Kerne, aber max 8
+
+	 Tipp: Die VM sollte die gleiche Hartdwareleistung anbietem, als wäre es 
+			eine reale Blechebüchse (IO)
+
+
+
+
+Setup: 
+	Tipp:
+	--Sicherung komprimieren
+
+
+
+master: Login
+msdb: alles rund um Jobs
+model: pfff wurscht
+
+
+
+Datenbanken:
+		Tipp: gib eine ordentliche Größe für die Dateien an
+			  trenne Daten von Logifle physikalisch
+			  Überleg das bei jeder DB neu
+
+DB Objekte:    --------------------->schneller
+			--  F()    Tab/View    Proz
+
+
+Seiten:
+	 8KB Seiten 
+	 --> Messung bzgl Auslastung: dbcc showcontig(Tabelle)
+	 --SEITEN / Mittlerer Seitendichte
+
+
+
+Agent:
+	Jobs, 
+	Alerts: Error ab Ebene 17 --> Admin
+
+	User meldet: Ebene 16: 
+
+	select from test
+
+	Operatoren = eigtl Kontaktliste
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
